@@ -59,6 +59,13 @@ async function MiningLandingContent({
 
         <section className="catalogue-section">
           <div className="page-shell">
+            <div className="industry-register-heading">
+              <div>
+                <p className="eyebrow eyebrow-dark"><span />Project register</p>
+                <h2>Mining</h2>
+              </div>
+              <p>Illustrative mining opportunities organized for an initial review. Project information and verification have not been provided.</p>
+            </div>
             <div className="catalogue-content">
               <CatalogueExplorer
                 key={JSON.stringify({ filters, initialPage })}
